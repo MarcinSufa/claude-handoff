@@ -22,7 +22,7 @@ test('unknown session id -> ok:false, nothing written', () => {
 })
 test('sessionNamePrefix slugs the project folder the way the harness names sessions', () => {
   assert.equal(sessionNamePrefix('c:\\Users\\x\\Projects\\agent test'), 'agent-test-')
-  assert.equal(sessionNamePrefix('/home/x/concretego-web'), 'concretego-web-')
+  assert.equal(sessionNamePrefix('/home/x/my-web-app'), 'my-web-app-')
 })
 test('composeTitle appends the generation number', () => {
   assert.equal(composeTitle('panel verdicts', 3), 'panel verdicts #3')
